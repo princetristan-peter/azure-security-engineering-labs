@@ -1,0 +1,8 @@
+*.pfx
+*.pem
+*.key
+*.csv
+*.env
+*secret*
+*credential*
+azureProfile.json
